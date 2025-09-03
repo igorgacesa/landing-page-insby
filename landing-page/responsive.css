@@ -1,0 +1,365 @@
+/* iPhone 13 - 390px */
+@media (max-width: 390px) {
+  /* Header */
+  .header {
+    width: 100%;
+    height: 70px;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    position: relative;
+  }
+
+  .container {
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 8px;
+  }
+
+  .content {
+    gap: 8px;
+    width: auto;
+    align-items: center;
+  }
+
+  .main-logo h2 {
+    font-size: 18px;
+  }
+
+  /* Sakrij desktop navigaciju */
+  .header .nav-links {
+    display: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Pokaži hamburger ikonu */
+  .hamburger {
+    display: block;
+    width: 32px;
+    height: 32px;
+    margin-top: 15px;
+    cursor: pointer;
+  }
+
+  /* Hamburger meni kada je aktivan */
+  .header .nav-links.active {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 70px; /* ispod headera */
+    right: 0;
+    width: 100%;
+    background-image: url("assets/images/dog.png");
+    padding: 16px;
+    gap: 12px;
+    border-radius: 0;
+  }
+
+  .header ul.active li a {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  /* Sakrij Get Started dugme */
+  .btn-get-started {
+    display: none;
+  }
+
+  /* Hero sekcija */
+  .hero-wrapper {
+    width: 100%;
+    height: 809px;
+    background-image: url("assets/images/dog.png");
+    background-size: cover;
+    background-position: 32% 35%;
+    padding-top: 20px;
+  }
+
+  .hero-content {
+    width: 313px;
+    height: 246px;
+    opacity: 1;
+    gap: 10px;
+    margin: 0 auto;
+    margin-top: -220px;
+    margin-left: 10px;
+  }
+
+  .hero-title-wrapper h1 {
+    font-size: 28px;
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 130%;
+    letter-spacing: 2.5%;
+  }
+
+  .hero-title-wrapper p {
+    width: 313px;
+    height: 119px;
+    opacity: 1;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .btn-hero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 180px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 28px;
+    letter-spacing: 0%;
+    margin-top: 80px;
+
+    background: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    border-radius: 50px;
+    transition: filter 0.3s ease;
+  }
+
+  .btn-hero:hover {
+    filter: brightness(0.9); /* efekat na hover */
+  }
+}
+
+/* SHOP sekcija */
+@media (max-width: 390px) {
+  .shop {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 0 10px;
+    box-sizing: border-box;
+    min-height: 1070px;
+  }
+
+  .shop .container {
+    width: 100%;
+    max-width: 390px;
+    padding-top: 50px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 1070px;
+    margin-left: -10px;
+  }
+
+  .shop-header {
+    width: 358px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 6px;
+    margin-left: 15px;
+    margin-top: -15px;
+  }
+
+  .shop-header h2 {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+  }
+
+  .shop-header svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .featured-products {
+    width: 100%;
+    border: none;
+    margin-top: 10px;
+  }
+
+  .fp-header {
+    width: 100%;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0;
+    margin-top: -50px;
+    margin-left: -10px;
+  }
+
+  .fp-header h2 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: -10px;
+    line-height: 100%;
+  }
+
+  .fp-links {
+    width: 358px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 0 0 0 -35px;
+  }
+
+  .fp-links a {
+    display: block;
+    font-family: Formative Trial;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: none;
+  }
+
+  .fp-links a:last-child {
+    margin-right: 0;
+  }
+
+  .fp-links a:hover,
+  .fp-links a.active {
+    transform: translateY(-1px);
+    color: #ffffff;
+    background: linear-gradient(86.93deg, #101828 0.18%, #233250 99.39%);
+    border: 1px solid #233250;
+    box-shadow: 2px 2px 4px 0px #0000001a;
+    padding: 8px 12px;
+  }
+
+  .fp-items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .fp-items .product-card:nth-child(n + 3) {
+    display: none;
+  }
+
+  .product-card {
+    width: 358px;
+    height: 427px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    margin-left: -22.5px;
+  }
+
+  .product-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .view-toggle {
+    display: none;
+  }
+
+  /* SERVICES Sekcija */
+  .services {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+    box-sizing: border-box;
+    /* margin-top: 120px; */
+  }
+
+  .services-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 6px;
+    width: 358px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+
+  .services-header svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .services-header h2 {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 100%;
+  }
+
+  @media (max-width: 390px) {
+    .services-featured {
+      display: grid;
+      grid-template-columns: repeat(2, 175px);
+      grid-template-rows: 175px 175px 178px;
+      gap: 6px 6px;
+      width: 100%;
+      max-width: 358px;
+      margin: 0 auto;
+      margin-top: -10px;
+      margin-left: -20px;
+      box-sizing: border-box;
+      border: none;
+    }
+
+    .service-card {
+      width: 100%;
+      height: 175px;
+      border-radius: 5px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .services-large {
+      width: 100%;
+      height: 178px;
+      border-radius: 5px;
+      overflow: hidden;
+      grid-column: 1 / -1;
+      grid-row-start: 3;
+      position: relative;
+    }
+
+    .services-large img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .service-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: "Formative Trial", sans-serif;
+      font-weight: 700;
+      font-size: 25px;
+      line-height: 100%;
+      letter-spacing: 0;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+      opacity: 1;
+      text-align: center;
+      pointer-events: none;
+    }
+  }
+}
